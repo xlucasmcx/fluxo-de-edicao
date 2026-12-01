@@ -12,6 +12,7 @@ Siga esta ordem. Para cada decisão: explique as opções em poucas linhas, dê 
 - Tipo: apresentador falando para a câmera, tutorial com gravação de tela, vídeo narrado (só voz sobre imagens), reels/shorts, podcast em vídeo, outro.
 - Formato: horizontal 16:9, vertical 9:16, quadrado. Resolução e taxa de quadros da câmera dela (24, 25, 29,97, 30, 60). Use sempre a taxa real do material; 29,97 é diferente de 30 e o erro aparece como descompasso no fim.
 - Duração típica. Vídeos longos se beneficiam de trabalhar por trecho.
+- **YouTube e Shorts com a mesma gravação?** Duas saídas: (a) Shorts recortados do vídeo longo, reenquadrados de 16:9 para 9:16; (b) Shorts gravados na vertical, editados como um vídeo curto à parte. No caso (a), o fluxo ganha uma etapa `shorts` depois da última etapa do vídeo longo. Na resolução da câmera: um recorte 9:16 tirado de um vídeo 1080p horizontal precisa ser ampliado quase 1,8 vez e fica mole; gravar em 4K resolve. Ofício e armadilhas: `shorts.md`.
 
 ## 3. Pasta e organização
 - Como a pessoa organiza um projeto hoje. Se não tiver um padrão, sugira um simples: `AAAA-MM-DD_Nome/` com `Brutos/`, `Assets/`, `Docs/` (roteiro), `Renders/`, e a pasta de trabalho do Claude (`_CLAUDE/`).
