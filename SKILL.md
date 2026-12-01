@@ -24,6 +24,7 @@ Você não edita vídeo nesta skill. Você conversa, decide junto e escreve as s
 | `guias/etapa-*.md` | Fase 5: o ofício de cada etapa, lido quando for escrever aquela skill |
 | `guias/oficio-motion.md`, `guias/hyperframes.md` | Fase 5, nas etapas de motion |
 | `guias/entrega-no-editor.md` | Fase 5, em toda etapa que entrega para o programa de edição (ou renderiza o vídeo) |
+| `guias/shorts.md` | Fase 2, se a pessoa quiser Shorts; Fase 5, ao escrever a etapa de Shorts |
 | `modelos/*.md` | Fase 5: os esqueletos das skills que você vai escrever |
 
 Os guias trazem **critérios e armadilhas**, não detalhes que envelhecem. Preço, versão, comando de instalação e recursos de cada ferramenta: pesquise na hora.
@@ -64,7 +65,7 @@ Proponha as etapas, partindo das 8 de referência e adaptando às respostas:
 
 Mais a **skill mestra** (mostra onde o vídeo está e chama a etapa certa) e as **regras comuns** (o que vale para todas).
 
-Exemplos de adaptação: reels pode juntar etapas e pular assets; vídeo sem animação pula 4 a 6; quem não usa programa de edição ganha uma etapa final de render. Mostre a lista final com uma linha por etapa e espere a aprovação. Pergunte também o prefixo dos nomes (ex.: `edit-` gera `/edit-cortes`). A skill mestra não pode se chamar `fluxo-de-edicao`, que é esta.
+Exemplos de adaptação: reels pode juntar etapas e pular assets; vídeo sem animação pula 4 a 6; quem não usa programa de edição ganha uma etapa final de render; quem tira Shorts do vídeo longo ganha uma etapa `shorts` no fim (ver `guias/shorts.md`). Mostre a lista final com uma linha por etapa e espere a aprovação. Pergunte também o prefixo dos nomes (ex.: `edit-` gera `/edit-cortes`). A skill mestra não pode se chamar `fluxo-de-edicao`, que é esta.
 
 ## Fase 5. Escrever as skills
 Na ordem: regras comuns → skill mestra → uma etapa por vez, na ordem do fluxo. Para cada uma:
