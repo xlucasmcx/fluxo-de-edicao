@@ -1,5 +1,7 @@
 # Fluxo de edição com o Claude Code
 
+> Cópia (fork) de [LeiteZ/fluxo-de-edicao](https://github.com/LeiteZ/fluxo-de-edicao), de Lucas Leite, com acréscimos para o **DaVinci Resolve gratuito** (`guias/entrega-no-editor.md`) e para **Shorts** tirados do vídeo longo (`guias/shorts.md`).
+
 Uma skill gratuita que te guia, passo a passo, a montar o **seu** fluxo de edição de vídeo com o Claude Code: cortes, animações, movimentos de câmera e efeitos sonoros, no seu estilo.
 
 Ela não é um prompt mágico e não entrega o meu fluxo pronto. Ela conversa com você, pergunta o que você quer, analisa as referências de que você gosta e escreve as skills de cada etapa para o seu jeito de trabalhar: YouTube, reels, vídeo narrado, com ou sem programa de edição.
@@ -15,13 +17,13 @@ O ponto de partida é um fluxo de 8 etapas que eu uso nos meus vídeos, com os b
 Abra o Claude Code e cole:
 
 ```
-Instala esta skill para mim: https://github.com/LeiteZ/fluxo-de-edicao
+Instala esta skill para mim: https://github.com/xlucasmcx/fluxo-de-edicao
 ```
 
 Ou, pelo terminal:
 
 ```bash
-git clone https://github.com/LeiteZ/fluxo-de-edicao ~/.claude/skills/fluxo-de-edicao
+git clone https://github.com/xlucasmcx/fluxo-de-edicao ~/.claude/skills/fluxo-de-edicao
 ```
 
 ## Como usar
