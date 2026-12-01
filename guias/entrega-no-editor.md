@@ -34,9 +34,22 @@ O formato que funcionou no fluxo de referência é o **FCP 7 XML (xmeml)**, impo
 
 ## Caminho B: outros programas
 - **Final Cut Pro:** usa FCPXML, um formato diferente do FCP7.
-- **DaVinci Resolve:** importa XML e FCPXML, e tem API de scripts.
+- **DaVinci Resolve:** importa XML e FCPXML. Na versão gratuita, veja a seção abaixo. A API de scripts para comandar o Resolve por fora ficou só na Studio a partir da 21.1.
 - Em qualquer um: pesquise o formato atual, gere o teste curto e copie o que o próprio programa exporta.
 - **Programas sem importação aberta:** siga o caminho C e entregue o vídeo pronto.
+
+### DaVinci Resolve gratuito (testado no Resolve 21 em 16/11/2026)
+- **Sem comando ao vivo.** Desde a 21.1, o scripting avançado (o que deixaria o Claude abrir projetos, montar a timeline e renderizar sozinho) e o servidor MCP são da Studio. Na gratuita, o Claude gera os arquivos e a pessoa faz duas coisas à mão: importar e exportar. Confira na hora se isso mudou.
+- **Importar:** Arquivo → Importar → Linha de tempo (Ctrl+Shift+I), com o XML do Final Cut Pro 7 (xmeml versão 5).
+- **Funcionou no teste:** cortes, vídeo e áudio vinculados, música numa trilha separada, zoom fixo, zoom com keyframes, volume, marcador e Cross Dissolve.
+- **Convenções que funcionaram:**
+  - material em 30 fps **constantes**: `timebase` 30 com `ntsc` FALSE. Vídeo de celular costuma ter taxa variável; faça uma cópia em taxa constante antes e aponte o XML para ela;
+  - cada `<file>` definido uma vez, com todos os dados, e reutilizado pelo `id` nos outros clipes;
+  - `pathurl` no formato `file://localhost/C%3a/...` (dois-pontos codificado);
+  - vídeo e áudio do mesmo take ligados por `<link>`.
+- **Ainda não testado** (faça o teste curto antes de usar): títulos nativos, legendas SRT, mudança de velocidade, 29,97 fps (NTSC), Cross Fade de áudio no XML, sobreposições com transparência (ProRes 4444 do HyperFrames) e a volta (exportar a timeline em XML para o Claude ler os ajustes).
+- **Animações e textos** chegam como clipes renderizados: não dá para editar o texto no Resolve; mudar é renderizar de novo. Legendas vão também em SRT, que o Resolve abre e deixa editar.
+- **Render final:** a pessoa exporta pela Exportação Rápida ou pela página Entrega. Para o fluxo sair inteiro sem o Resolve, use o caminho C.
 
 ## Caminho C: sem programa (o Claude entrega o vídeo)
 - Uma etapa final de **render** monta tudo com FFmpeg: os cortes da câmera com a câmera em escala e posição, as animações por cima (tela cheia e sobreposição com transparência) e o áudio com os efeitos nos níveis certos. Exporta um MP4.
